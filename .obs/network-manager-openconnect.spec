@@ -76,7 +76,7 @@ fi
 %if %with gtk4
         --with-gtk4 \
 %endif
-        --with-dist-version=%{version}-%{release}
+        --with-dist-version=%{version}
 make %{?_smp_mflags}
 
 %install
